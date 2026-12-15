@@ -3,6 +3,7 @@ name = "firstalert"
 description = "FirstAlert core: receives earthquake early warnings, earthquake and tsunami information, decides how to alert, and words the alerts"
 version.workspace = true
 edition.workspace = true
+rust-version.workspace = true
 authors.workspace = true
 repository.workspace = true
 publish.workspace = true

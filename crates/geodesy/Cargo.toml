@@ -3,6 +3,7 @@ name = "geodesy"
 description = "Geodesy on the sphere: coordinates, distances, bearings, projections and polygons"
 version.workspace = true
 edition.workspace = true
+rust-version.workspace = true
 authors.workspace = true
 repository.workspace = true
 publish.workspace = true

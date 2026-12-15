@@ -3,6 +3,7 @@ name = "japan"
 description = "Japan: its prefectures, their boundaries, and the areas of the earthquake information"
 version.workspace = true
 edition.workspace = true
+rust-version.workspace = true
 authors.workspace = true
 repository.workspace = true
 publish.workspace = true

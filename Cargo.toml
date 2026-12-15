@@ -5,6 +5,7 @@ members = ["crates/lenient", "crates/geodesy", "crates/jma", "crates/japan", "cr
 [workspace.package]
 version = "0.1.0"
 edition = "2024"
+rust-version = "1.88"
 authors = ["Nercone <nercone@nercone.dev>"]
 repository = "https://github.com/nercone-labs/firstalert"
 publish = false

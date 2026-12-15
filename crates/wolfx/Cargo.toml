@@ -3,6 +3,7 @@ name = "wolfx"
 description = "Messages of the Wolfx Open API (JMA earthquake early warnings, earthquake lists and tsunami information)"
 version.workspace = true
 edition.workspace = true
+rust-version.workspace = true
 authors.workspace = true
 repository.workspace = true
 publish.workspace = true

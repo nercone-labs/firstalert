@@ -3,6 +3,7 @@ name = "firstalert-ffi"
 description = "The C interface of the FirstAlert core, and its Java Native Interface for Android"
 version.workspace = true
 edition.workspace = true
+rust-version.workspace = true
 authors.workspace = true
 repository.workspace = true
 publish.workspace = true

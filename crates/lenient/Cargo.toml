@@ -3,6 +3,7 @@ name = "lenient"
 description = "Lenient reading of JSON values: a field that is missing or of an unexpected type is absent, not an error"
 version.workspace = true
 edition.workspace = true
+rust-version.workspace = true
 authors.workspace = true
 repository.workspace = true
 publish.workspace = true
