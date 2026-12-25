@@ -54,6 +54,11 @@ jobs:
         app/src/test
       test-rust: true
       test-rust-deny: true
+      # The C and JNI interface is where the unsafe code is.
+      test-rust-miri: true
+      rust-miri-args: -p firstalert-ffi --locked
+      # Miri: the tests read files, which needs isolation off.
+      environment-variables: MIRIFLAGS=-Zmiri-disable-isolation
       test-osv: true
       test-android: true
       android-ndk: 30.0.16248370

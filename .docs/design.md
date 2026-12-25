@@ -308,7 +308,8 @@ after a warning, and the catch-up on every opening).
 The workflows are callers of the shared workflows of
 [nercone-dev/workflows](https://github.com/nercone-dev/workflows), like those of the other
 applications of nercone-labs. `test.yml` runs on every push to `main` and every pull request:
-`cargo fmt`, `cargo clippy` with warnings denied and `cargo test` over the workspace, the
+`cargo fmt`, `cargo clippy` with warnings denied and `cargo test` over the workspace, the tests of
+`firstalert-ffi` under Miri (where the `unsafe` code of the C and JNI interface is), the
 Android build and unit tests (`:app:testDebugUnitTest :app:assembleRelease`), cargo-deny
 (RustSec advisories, licenses, wildcard requirements and sources, as `deny.toml` sets them),
 OSV-Scanner over `Cargo.lock` and `gradle/verification-metadata.xml` and CodeQL (`test-codeql`, with the tests left out:
